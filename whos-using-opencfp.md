@@ -1,2 +1,2 @@
-[TrueNorth PHP](http://cfp.truenorthphp.ca)
-DevOpsDays Toronto (pre-production)
+* [TrueNorth PHP](http://cfp.truenorthphp.ca) (conference cfp's since 2013)
+* DevOpsDays Toronto (pre-production) (conference cfp's starting 2016)
