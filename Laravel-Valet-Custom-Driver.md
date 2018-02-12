@@ -1,3 +1,5 @@
+## Instructions 
+
 If you are using Laravel Valet you will need this to use a Custom Driver to work on OpenCFP locally. 
 
 Here are the docs
@@ -10,6 +12,8 @@ Here are the docs
 6. Modify location ~ \.php$ block to add the CFP_ENV parameter
 
 Running valet secure is easy way to get the nginx conf file to show up in your valet folder, otherwise it is somewhere else you have to go digging for. As a bonus you can now work with SSL locally. 
+
+## Code for Custom Driver
 
 ```
 <?php
