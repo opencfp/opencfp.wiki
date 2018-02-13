@@ -10,6 +10,7 @@ Here are the docs
 4. > valet secure SITE_NAME
 5. > vim ~/.valet/Nginx/SiteName.conf
 6. Modify location ~ \.php$ block to add the CFP_ENV parameter
+7. > valet restart
 
 Running valet secure is easy way to get the nginx conf file to show up in your valet folder, otherwise it is somewhere else you have to go digging for. As a bonus you can now work with SSL locally. 
 
@@ -30,11 +31,15 @@ class OpenCFPValetDriver extends ValetDriver
      */
     public function serves($sitePath, $siteName, $uri)
     {
-        if (file_exists($sitePath.'/bin/opencfp')) {
-             return true;
+        $composer = json_decode(file_get_contents($sitePath . '/composer.json'), true);
+
+        if($composer['name'] == 'opencfp/opencfp')
+        {
+            return true;
         }
 
         return false;
+
     }
 
     /**
