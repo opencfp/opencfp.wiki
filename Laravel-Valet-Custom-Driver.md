@@ -31,11 +31,14 @@ class OpenCFPValetDriver extends ValetDriver
      */
     public function serves($sitePath, $siteName, $uri)
     {
-        $composer = json_decode(file_get_contents($sitePath . '/composer.json'), true);
-
-        if($composer['name'] == 'opencfp/opencfp')
+        if (file_exists($sitePath . '/composer.json'))
         {
-            return true;
+            $composer = json_decode(file_get_contents($sitePath . '/composer.json'), true);
+
+            if($composer['name'] == 'opencfp/opencfp')
+            {
+                   return true;
+            }
         }
 
         return false;
