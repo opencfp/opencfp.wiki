@@ -3,3 +3,4 @@
 * [DevOpsDays Switzerland (Zurich)](https://cfp.devopsdays.ch/)
 * [Dutch PHP Conference](https://cfp.phpconference.nl/)
 * [ScotlandPHP](https://cfs.scotlandphp.co.uk/)
+* [WordCamp Europe](https://apply.wp-europe.org/)
